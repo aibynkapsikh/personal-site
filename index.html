@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aibyn Kapsikh</title>
+<meta name="description" content="">
+<meta name="theme-color" content="#0B1220">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip</a>
+<header class="top">
+  <a class="logo" href="#home" aria-label="Aibyn Kapsikh">AK<span>.</span></a>
+  <nav id="nav" data-i18n-aria="navLabel">
+    <a href="#education" data-i18n="nav_education"></a>
+    <a href="#subjects" data-i18n="nav_subjects"></a>
+    <a href="#projects" data-i18n="nav_projects"></a>
+    <a href="#interests" data-i18n="nav_interests"></a>
+    <a href="#plans" data-i18n="nav_plans"></a>
+    <a href="#contact" data-i18n="nav_contact"></a>
+  </nav>
+  <div class="lang" role="group" data-i18n-aria="langLabel">
+    <button type="button" data-lang="kk" lang="kk">KZ</button>
+    <button type="button" data-lang="ru" lang="ru">RU</button>
+    <button type="button" data-lang="en" lang="en">EN</button>
+  </div>
+</header>
+
+<main id="main">
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Aibyn<br>Kapsikh<i class="cursor" aria-hidden="true"></i></h1>
+      <p class="lead" data-i18n="hero_lead"></p>
+      <div class="cta">
+        <a class="btn primary" href="#projects" data-i18n="cta_projects"></a>
+        <a class="btn" href="#contact" data-i18n="cta_contact"></a>
+      </div>
+    </div>
+    <ul class="facts" aria-label="Facts">
+      <li><strong>KBTU</strong><span data-i18n="fact_year"></span></li>
+      <li><strong>Information Systems</strong><span data-i18n="fact_major"></span></li>
+      <li><strong>KZ / RU / EN</strong><span data-i18n="fact_langs"></span></li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2 data-i18n="nav_education"></h2>
+    <p data-i18n="edu_text"></p>
+    <p id="school" hidden></p>
+  </section>
+
+  <section id="subjects">
+    <h2 data-i18n="subjects_title"></h2>
+    <p class="muted" data-i18n="subjects_intro"></p>
+    <ul id="subjectList" class="grid"></ul>
+  </section>
+
+  <section id="projects">
+    <h2 data-i18n="nav_projects"></h2>
+    <ul id="projectList" class="grid wide"></ul>
+  </section>
+
+  <section id="interests">
+    <h2 data-i18n="nav_interests"></h2>
+    <p data-i18n="interests_text"></p>
+    <div id="achievements" hidden>
+      <h3 data-i18n="ach_title"></h3>
+      <ul id="achList" class="plain"></ul>
+    </div>
+  </section>
+
+  <section id="plans">
+    <h2 data-i18n="nav_plans"></h2>
+    <p data-i18n="plans_text"></p>
+  </section>
+
+  <section id="contact">
+    <h2 data-i18n="nav_contact"></h2>
+    <p data-i18n="contact_text"></p>
+    <ul id="linkList" class="links" hidden></ul>
+    <h3 data-i18n="privacy_title"></h3>
+    <p class="muted" data-i18n="privacy_text"></p>
+  </section>
+</main>
+
+<footer>
+  <span>&copy; 2026 Aibyn Kapsikh</span>
+  <span data-i18n="footer_note"></span>
+</footer>
+<noscript><p class="ns">Please enable JavaScript to view this site. / Сайтты көру үшін JavaScript қосыңыз. / Включите JavaScript для просмотра сайта.</p></noscript>
+<script src="assets/i18n.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
